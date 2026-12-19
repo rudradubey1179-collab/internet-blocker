@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Ward</string>
+    <string name="pin_enter">Enter PIN</string>
+    <string name="pin_create">Create PIN</string>
+    <string name="pin_confirm">Confirm PIN</string>
+    <string name="tab_blocked">Blocked</string>
+    <string name="tab_all">All</string>
+    <string name="search_placeholder">Search</string>
+    <string name="empty_apps">No apps</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_protection">Protection</string>
+    <string name="protection_app_blocker">App Blocker</string>
+    <string name="protection_uninstall_lock">Uninstall Lock</string>
+    <string name="protection_battery_exemption">Battery Exemption</string>
+    <string name="protection_change_pin">Change PIN</string>
+    <string name="protection_lock_safe_boot">Lock Safe Boot</string>
+    <string name="action_unlock">Unlock</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="notification_channel_name">Ward</string>
+    <string name="notification_active">Active</string>
+    <string name="accessibility_service_description">App Blocker</string>
+    <string name="device_admin_label">Ward</string>
+    <string name="device_admin_description">Uninstall Lock</string>
+    <string name="cd_backspace">Delete digit</string>
+    <string name="cd_internet_toggle">Internet block</string>
+    <string name="cd_app_block_toggle">App block</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_chevron">Open</string>
+    <string name="cd_pin_dot">PIN digit</string>
+</resources>
